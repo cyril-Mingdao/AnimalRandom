@@ -5,7 +5,7 @@
   Copyright © 2026 詹宗龍（臺中明道中學）. All rights reserved.
   【引用來源】
   動物圖片蒐集自網路，著作權屬各原權利人，僅限於教學使用。
-  臺羅字型使用「豆腐烏 Tauhu Oo」（https://tauhu.tw/），依 SIL Open Font License 1.1 授權。
+  臺羅字型使用「豆腐烏 Tauhu Oo 20.05」子集（https://tauhu.tw/ ，SIL Open Font License 1.1，見 fonts/OFL.txt）。
   本網頁之程式碼、版面與教案設計著作權屬詹宗龍所有，僅供非營利之教育教學使用；前述引用之他人作品，著作權仍屬各原權利人。
   未經著作權人書面授權，不得重製、改作、散布或修改本網頁之全部或一部分。
 -->
@@ -15,14 +15,19 @@
     <meta name="author" content="詹宗龍（臺中明道中學）">
     <meta name="copyright" content="© 2026 詹宗龍（臺中明道中學）。保留一切權利。">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--RANDOMSPEED-->
+<link rel="preload" href="fonts/tauhu-oo-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/image.webp" media="(orientation:landscape)" fetchpriority="high">
+<link rel="preload" as="image" href="img/image-jpg.webp" media="(orientation:portrait)" fetchpriority="high">
+<style>@font-face{font-family:TauhuOoSub;src:url(fonts/tauhu-oo-sub.woff2) format("woff2");font-weight:400;font-display:swap}</style>
     <title>動物亂數</title>
-    <link href="https://tauhu.tw/tauhu-oo.css" rel="stylesheet">
+    
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: tauhu-oo, sans-serif;
+            font-family: TauhuOoSub, tauhu-oo, sans-serif;
             user-select: none;
             -webkit-user-select: none;
             -moz-user-select: none;
@@ -48,7 +53,7 @@
         /* 橫式螢幕使用 pic.png 背景 */
         @media screen and (orientation: landscape) {
             #game-container {
-                background-image: url('img/image.png');
+                background-image: url('img/image.webp');
                 background-size: 100% 100%;
                 background-position: center;
                 background-repeat: no-repeat;
@@ -58,7 +63,7 @@
         /* 直式螢幕使用 pic2.png 背景 */
         @media screen and (orientation: portrait) {
             #game-container {
-                background-image: url('img/image.jpg');
+                background-image: url('img/image-jpg.webp');
                 background-size: contain;
                 background-position: center;
                 background-repeat: no-repeat;
@@ -312,84 +317,84 @@
     <div id="copyright-bar">© 2026 詹宗龍（臺中明道中學）</div>
     <div id="tailo-overlay">
         <div id="tailo-close-btn">關閉</div>
-        <img id="tailo-image" src="img/tailo-image.png?v=2" alt="台羅拼音表">
+        <img id="tailo-image" src="img/tailo-image.webp?v=2" alt="台羅拼音表">
     </div>
 
     <!-- 遊戲容器 -->
     <div id="game-container">
         <div class="slide" data-id="0">
             <div class="slide-text">ka-tsua̍h</div>
-            <img class="slide-image" src="img/slide-image.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="1">
             <div class="slide-text">tshân-enn</div>
-            <img class="slide-image" src="img/slide-image_2.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_2.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="2">
             <div class="slide-text">tshân-inn</div>
-            <img class="slide-image" src="img/slide-image_2.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_2.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="3">
             <div class="slide-text">tsháu-kâu</div>
-            <img class="slide-image" src="img/slide-image_3.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_3.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="4">
             <div class="slide-text">siān-thâng-á</div>
-            <img class="slide-image" src="img/slide-image_4.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_4.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="5">
             <div class="slide-text">sîn-âng-á</div>
-            <img class="slide-image" src="img/slide-image_4.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_4.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="6">
             <div class="slide-text">tsháu-meh-á</div>
-            <img class="slide-image" src="img/slide-image_5.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_5.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="7">
             <div class="slide-text">báng-á</div>
-            <img class="slide-image" src="img/slide-image_6.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_6.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="8">
             <div class="slide-text">phîn-á</div>
-            <img class="slide-image" src="img/slide-image_7.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_7.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="9">
             <div class="slide-text">bué-ia̍h-á</div>
-            <img class="slide-image" src="img/slide-image_8.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_8.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="10">
             <div class="slide-text">bé-ia̍h-á</div>
-            <img class="slide-image" src="img/slide-image_8.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_8.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="11">
             <div class="slide-text">ôo-tia̍p</div>
-            <img class="slide-image" src="img/slide-image_8.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_8.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="12">
             <div class="slide-text">bi̍t-pô</div>
-            <img class="slide-image" src="img/slide-image_9.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_9.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="13">
             <div class="slide-text">iā-pô</div>
-            <img class="slide-image" src="img/slide-image_9.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_9.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="14">
             <div class="slide-text">ji̍t-pô</div>
-            <img class="slide-image" src="img/slide-image_9.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_9.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="15">
@@ -404,42 +409,42 @@
 
         <div class="slide" data-id="17">
             <div class="slide-text">bā-hio̍h</div>
-            <img class="slide-image" src="img/slide-image_11.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_11.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="18">
             <div class="slide-text">ing</div>
-            <img class="slide-image" src="img/slide-image_11.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_11.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="19">
             <div class="slide-text">hué-kim-koo</div>
-            <img class="slide-image" src="img/slide-image_12.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_12.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="20">
             <div class="slide-text">hé-kim-koo</div>
-            <img class="slide-image" src="img/slide-image_12.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_12.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="21">
             <div class="slide-text">hué-kim-tshenn</div>
-            <img class="slide-image" src="img/slide-image_12.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_12.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="22">
             <div class="slide-text">hé-kim-tshinn</div>
-            <img class="slide-image" src="img/slide-image_12.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_12.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="23">
             <div class="slide-text">tshàu-ia̍h-á</div>
-            <img class="slide-image" src="img/slide-image_13.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_13.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="24">
             <div class="slide-text">thái-ko-ia̍h-á</div>
-            <img class="slide-image" src="img/slide-image_13.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_13.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="25">
@@ -459,12 +464,12 @@
 
         <div class="slide" data-id="28">
             <div class="slide-text">tōo-kún-á</div>
-            <img class="slide-image" src="img/slide-image_15.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_15.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="29">
             <div class="slide-text">tōo-ún-á</div>
-            <img class="slide-image" src="img/slide-image_15.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_15.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="30">
@@ -514,12 +519,12 @@
 
         <div class="slide" data-id="39">
             <div class="slide-text">hôo-liu</div>
-            <img class="slide-image" src="img/slide-image_19.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_19.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="40">
             <div class="slide-text">tōo-kuai-á</div>
-            <img class="slide-image" src="img/slide-image_20.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_20.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="41">
@@ -544,47 +549,47 @@
 
         <div class="slide" data-id="45">
             <div class="slide-text">lo̍k-kak-ku</div>
-            <img class="slide-image" src="img/slide-image_24.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_24.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="46">
             <div class="slide-text">tshǹg-á-hî</div>
-            <img class="slide-image" src="img/slide-image_25.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_25.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="47">
             <div class="slide-text">oo-àng-tshǹg</div>
-            <img class="slide-image" src="img/slide-image_25.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_25.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="48">
             <div class="slide-text">ngôo-khî</div>
-            <img class="slide-image" src="img/slide-image_26.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_26.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="49">
             <div class="slide-text">môo-khî</div>
-            <img class="slide-image" src="img/slide-image_26.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_26.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="50">
             <div class="slide-text">gôo-khî</div>
-            <img class="slide-image" src="img/slide-image_26.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_26.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="51">
             <div class="slide-text">kî-lîn-lo̍k</div>
-            <img class="slide-image" src="img/slide-image_27.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_27.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="52">
             <div class="slide-text">tn̂g-ām-lo̍k</div>
-            <img class="slide-image" src="img/slide-image_27.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_27.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="53">
             <div class="slide-text">khiā-gô</div>
-            <img class="slide-image" src="img/slide-image_28.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_28.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="54">
@@ -594,7 +599,7 @@
 
         <div class="slide" data-id="55">
             <div class="slide-text">tsu-á-ku</div>
-            <img class="slide-image" src="img/slide-image_30.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_30.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="56">
@@ -604,27 +609,27 @@
 
         <div class="slide" data-id="57">
             <div class="slide-text">bí-ku</div>
-            <img class="slide-image" src="img/slide-image_32.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_32.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="58">
             <div class="slide-text">bí-tâi</div>
-            <img class="slide-image" src="img/slide-image_32.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_32.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="59">
             <div class="slide-text">bí-thâng</div>
-            <img class="slide-image" src="img/slide-image_32.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_32.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="60">
             <div class="slide-text">giâ-kang</div>
-            <img class="slide-image" src="img/slide-image_33.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_33.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="61">
             <div class="slide-text">lâ-giâ</div>
-            <img class="slide-image" src="img/slide-image_34.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_34.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="62">
@@ -659,7 +664,7 @@
 
         <div class="slide" data-id="68">
             <div class="slide-text">káu-hiā</div>
-            <img class="slide-image" src="img/slide-image_40.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_40.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="69">
@@ -699,27 +704,27 @@
 
         <div class="slide" data-id="76">
             <div class="slide-text">lò-kha-báng</div>
-            <img class="slide-image" src="img/slide-image_45.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_45.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="77">
             <div class="slide-text">oo-bui</div>
-            <img class="slide-image" src="img/slide-image_46.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_46.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="78">
             <div class="slide-text">pe̍h-hiā</div>
-            <img class="slide-image" src="img/slide-image_47.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_47.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="79">
             <div class="slide-text">tuā-tsuí-hiā</div>
-            <img class="slide-image" src="img/slide-image_47.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_47.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="80">
             <div class="slide-text">phang</div>
-            <img class="slide-image" src="img/slide-image_48.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_48.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="81">
@@ -734,22 +739,22 @@
 
         <div class="slide" data-id="83">
             <div class="slide-text">tshàu-tshènn-ku-á</div>
-            <img class="slide-image" src="img/slide-image_50.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_50.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="84">
             <div class="slide-text">tshàu-tshìnn-ku-á</div>
-            <img class="slide-image" src="img/slide-image_50.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_50.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="85">
             <div class="slide-text">tshi</div>
-            <img class="slide-image" src="img/slide-image_51.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_51.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="86">
             <div class="slide-text">tshu</div>
-            <img class="slide-image" src="img/slide-image_51.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_51.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="87">
@@ -779,22 +784,22 @@
 
         <div class="slide" data-id="92">
             <div class="slide-text">nńg-khî</div>
-            <img class="slide-image" src="img/slide-image_54.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_54.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="93">
             <div class="slide-text">tshân-kap-á</div>
-            <img class="slide-image" src="img/slide-image_55.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_55.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="94">
             <div class="slide-text">tsuí-ke</div>
-            <img class="slide-image" src="img/slide-image_55.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_55.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="95">
             <div class="slide-text">sì-kha-á</div>
-            <img class="slide-image" src="img/slide-image_55.jpg" alt="動物圖片">
+            <img class="slide-image" src="img/slide-image_55.webp" alt="動物圖片">
         </div>
 
         <div class="slide" data-id="96">
@@ -968,6 +973,6 @@
         showSlide(0);
         updateStatus();
     </script>
-<script>/* 預載圖片（拆圖版新增；不影響版面與流程） */window.addEventListener("load",function(){try{["img/image.jpg", "img/image.png", "img/slide-image.jpg", "img/slide-image_10.jpg", "img/slide-image_11.jpg", "img/slide-image_12.jpg", "img/slide-image_13.jpg", "img/slide-image_14.jpg", "img/slide-image_15.jpg", "img/slide-image_16.jpg", "img/slide-image_17.jpg", "img/slide-image_18.jpg", "img/slide-image_19.jpg", "img/slide-image_2.jpg", "img/slide-image_20.jpg", "img/slide-image_21.jpg", "img/slide-image_22.jpg", "img/slide-image_23.jpg", "img/slide-image_24.jpg", "img/slide-image_25.jpg", "img/slide-image_26.jpg", "img/slide-image_27.jpg", "img/slide-image_28.jpg", "img/slide-image_29.jpg", "img/slide-image_3.jpg", "img/slide-image_30.jpg", "img/slide-image_31.jpg", "img/slide-image_32.jpg", "img/slide-image_33.jpg", "img/slide-image_34.jpg", "img/slide-image_35.jpg", "img/slide-image_36.jpg", "img/slide-image_37.jpg", "img/slide-image_38.jpg", "img/slide-image_39.jpg", "img/slide-image_4.jpg", "img/slide-image_40.jpg", "img/slide-image_41.jpg", "img/slide-image_42.jpg", "img/slide-image_43.jpg", "img/slide-image_44.jpg", "img/slide-image_45.jpg", "img/slide-image_46.jpg", "img/slide-image_47.jpg", "img/slide-image_48.jpg", "img/slide-image_49.jpg", "img/slide-image_5.jpg", "img/slide-image_50.jpg", "img/slide-image_51.jpg", "img/slide-image_52.jpg", "img/slide-image_53.jpg", "img/slide-image_54.jpg", "img/slide-image_55.jpg", "img/slide-image_56.jpg", "img/slide-image_57.jpg", "img/slide-image_58.jpg", "img/slide-image_6.jpg", "img/slide-image_7.jpg", "img/slide-image_8.jpg", "img/slide-image_9.jpg", "img/tailo-image.png?v=2"].forEach(function(u){var i=new Image();i.src=u;});}catch(e){}});</script>
+<script>/* 預載圖片（拆圖版新增；不影響版面與流程） */window.addEventListener("load",function(){try{["img/image-jpg.webp", "img/image.webp", "img/slide-image.webp", "img/slide-image_10.jpg", "img/slide-image_11.webp", "img/slide-image_12.webp", "img/slide-image_13.webp", "img/slide-image_14.jpg", "img/slide-image_15.webp", "img/slide-image_16.jpg", "img/slide-image_17.jpg", "img/slide-image_18.jpg", "img/slide-image_19.webp", "img/slide-image_2.webp", "img/slide-image_20.webp", "img/slide-image_21.jpg", "img/slide-image_22.jpg", "img/slide-image_23.jpg", "img/slide-image_24.webp", "img/slide-image_25.webp", "img/slide-image_26.webp", "img/slide-image_27.webp", "img/slide-image_28.webp", "img/slide-image_29.jpg", "img/slide-image_3.webp", "img/slide-image_30.webp", "img/slide-image_31.jpg", "img/slide-image_32.webp", "img/slide-image_33.webp", "img/slide-image_34.webp", "img/slide-image_35.jpg", "img/slide-image_36.jpg", "img/slide-image_37.jpg", "img/slide-image_38.jpg", "img/slide-image_39.jpg", "img/slide-image_4.webp", "img/slide-image_40.webp", "img/slide-image_41.jpg", "img/slide-image_42.jpg", "img/slide-image_43.jpg", "img/slide-image_44.jpg", "img/slide-image_45.webp", "img/slide-image_46.webp", "img/slide-image_47.webp", "img/slide-image_48.webp", "img/slide-image_49.jpg", "img/slide-image_5.webp", "img/slide-image_50.webp", "img/slide-image_51.webp", "img/slide-image_52.jpg", "img/slide-image_53.jpg", "img/slide-image_54.webp", "img/slide-image_55.webp", "img/slide-image_56.jpg", "img/slide-image_57.jpg", "img/slide-image_58.jpg", "img/slide-image_6.webp", "img/slide-image_7.webp", "img/slide-image_8.webp", "img/slide-image_9.webp", "img/tailo-image.webp?v=2"].forEach(function(u){var i=new Image();i.src=u;});}catch(e){}});</script>
 </body>
 </html>

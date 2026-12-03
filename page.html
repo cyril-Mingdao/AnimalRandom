@@ -282,6 +282,22 @@
                 right: 10px;
             }
         }
+
+        /* 版權列（2026-12-03）：頂端正中央，與全螢幕／QR 鈕同一條帶 */
+        #copyright-bar {
+            position: fixed; z-index: 1500; left: 50%; transform: translateX(-50%);
+            top: clamp(4px,0.9vh,14px); height: clamp(30px,4.2vh,52px); display: flex; align-items: center;
+            font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+            font-size: clamp(12px, 2.1vh, 24px); font-weight: 700; color: #222;
+            white-space: nowrap; pointer-events: none;
+        }
+        /* 拼音表「返回」鈕移到兩顆圖示鈕下方，不重疊 */
+        #tailo-overlay #tailo-close-btn { top: calc(clamp(4px,0.9vh,14px) + clamp(30px,4.2vh,52px) + 12px); }
+        @media (orientation: portrait) {
+            #copyright-bar { top: calc(calc((100vh - min(100vh,calc(100vw * 1.778))) / 2 + min(100vh,calc(100vw * 1.778)) * 0.004) + clamp(30px,calc(min(100vh,calc(100vw * 1.778)) * 0.036),52px) + 6px); height: auto;
+                font-size: clamp(11px, calc(min(100vh,calc(100vw * 1.778)) * 0.017), 20px); }
+            #tailo-overlay #tailo-close-btn { top: calc(calc((100vh - min(100vh,calc(100vw * 1.778))) / 2 + min(100vh,calc(100vw * 1.778)) * 0.004) + clamp(30px,calc(min(100vh,calc(100vw * 1.778)) * 0.036),52px) + 12px); }
+        }
     </style>
 <!--FAVICON--><link rel="icon" type="image/png" sizes="192x192" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><!--/FAVICON-->
 </head>
@@ -293,9 +309,10 @@
     <div id="tailo-btn">台羅拼音</div>
 
     <!-- 台羅拼音表全螢幕顯示 -->
+    <div id="copyright-bar">© 2026 詹宗龍（臺中明道中學）</div>
     <div id="tailo-overlay">
         <div id="tailo-close-btn">關閉</div>
-        <img id="tailo-image" src="img/tailo-image.png" alt="台羅拼音表">
+        <img id="tailo-image" src="img/tailo-image.png?v=2" alt="台羅拼音表">
     </div>
 
     <!-- 遊戲容器 -->
@@ -951,6 +968,6 @@
         showSlide(0);
         updateStatus();
     </script>
-<script>/* 預載圖片（拆圖版新增；不影響版面與流程） */window.addEventListener("load",function(){try{["img/image.jpg", "img/image.png", "img/slide-image.jpg", "img/slide-image_10.jpg", "img/slide-image_11.jpg", "img/slide-image_12.jpg", "img/slide-image_13.jpg", "img/slide-image_14.jpg", "img/slide-image_15.jpg", "img/slide-image_16.jpg", "img/slide-image_17.jpg", "img/slide-image_18.jpg", "img/slide-image_19.jpg", "img/slide-image_2.jpg", "img/slide-image_20.jpg", "img/slide-image_21.jpg", "img/slide-image_22.jpg", "img/slide-image_23.jpg", "img/slide-image_24.jpg", "img/slide-image_25.jpg", "img/slide-image_26.jpg", "img/slide-image_27.jpg", "img/slide-image_28.jpg", "img/slide-image_29.jpg", "img/slide-image_3.jpg", "img/slide-image_30.jpg", "img/slide-image_31.jpg", "img/slide-image_32.jpg", "img/slide-image_33.jpg", "img/slide-image_34.jpg", "img/slide-image_35.jpg", "img/slide-image_36.jpg", "img/slide-image_37.jpg", "img/slide-image_38.jpg", "img/slide-image_39.jpg", "img/slide-image_4.jpg", "img/slide-image_40.jpg", "img/slide-image_41.jpg", "img/slide-image_42.jpg", "img/slide-image_43.jpg", "img/slide-image_44.jpg", "img/slide-image_45.jpg", "img/slide-image_46.jpg", "img/slide-image_47.jpg", "img/slide-image_48.jpg", "img/slide-image_49.jpg", "img/slide-image_5.jpg", "img/slide-image_50.jpg", "img/slide-image_51.jpg", "img/slide-image_52.jpg", "img/slide-image_53.jpg", "img/slide-image_54.jpg", "img/slide-image_55.jpg", "img/slide-image_56.jpg", "img/slide-image_57.jpg", "img/slide-image_58.jpg", "img/slide-image_6.jpg", "img/slide-image_7.jpg", "img/slide-image_8.jpg", "img/slide-image_9.jpg", "img/tailo-image.png"].forEach(function(u){var i=new Image();i.src=u;});}catch(e){}});</script>
+<script>/* 預載圖片（拆圖版新增；不影響版面與流程） */window.addEventListener("load",function(){try{["img/image.jpg", "img/image.png", "img/slide-image.jpg", "img/slide-image_10.jpg", "img/slide-image_11.jpg", "img/slide-image_12.jpg", "img/slide-image_13.jpg", "img/slide-image_14.jpg", "img/slide-image_15.jpg", "img/slide-image_16.jpg", "img/slide-image_17.jpg", "img/slide-image_18.jpg", "img/slide-image_19.jpg", "img/slide-image_2.jpg", "img/slide-image_20.jpg", "img/slide-image_21.jpg", "img/slide-image_22.jpg", "img/slide-image_23.jpg", "img/slide-image_24.jpg", "img/slide-image_25.jpg", "img/slide-image_26.jpg", "img/slide-image_27.jpg", "img/slide-image_28.jpg", "img/slide-image_29.jpg", "img/slide-image_3.jpg", "img/slide-image_30.jpg", "img/slide-image_31.jpg", "img/slide-image_32.jpg", "img/slide-image_33.jpg", "img/slide-image_34.jpg", "img/slide-image_35.jpg", "img/slide-image_36.jpg", "img/slide-image_37.jpg", "img/slide-image_38.jpg", "img/slide-image_39.jpg", "img/slide-image_4.jpg", "img/slide-image_40.jpg", "img/slide-image_41.jpg", "img/slide-image_42.jpg", "img/slide-image_43.jpg", "img/slide-image_44.jpg", "img/slide-image_45.jpg", "img/slide-image_46.jpg", "img/slide-image_47.jpg", "img/slide-image_48.jpg", "img/slide-image_49.jpg", "img/slide-image_5.jpg", "img/slide-image_50.jpg", "img/slide-image_51.jpg", "img/slide-image_52.jpg", "img/slide-image_53.jpg", "img/slide-image_54.jpg", "img/slide-image_55.jpg", "img/slide-image_56.jpg", "img/slide-image_57.jpg", "img/slide-image_58.jpg", "img/slide-image_6.jpg", "img/slide-image_7.jpg", "img/slide-image_8.jpg", "img/slide-image_9.jpg", "img/tailo-image.png?v=2"].forEach(function(u){var i=new Image();i.src=u;});}catch(e){}});</script>
 </body>
 </html>

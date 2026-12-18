@@ -111,7 +111,7 @@ d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenc
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《動物亂數》", "img": ["handout-1.webp?v=068e1686", "handout-2.webp?v=33213b04", "handout-3.webp?v=addf40cf", "handout-4.webp?v=0e253fd8", "handout-5.webp?v=6ba1c206"], "pdf": "handout.pdf?v=d4e86349", "name": "詹宗龍-動物亂數-學思達講義(小組).pdf", "wide": true, "tl": "handout-text.json?v=399f0493"}, {"tab": "講義(個人)", "title": "學思達講義(個人)《動物亂數》", "img": ["handout-personal-1.webp?v=ada0d4a3", "handout-personal-2.webp?v=74b4811c"], "pdf": "handout-personal.pdf?v=1a68615a", "name": "詹宗龍-動物亂數-學思達講義(個人).pdf", "wide": true, "tl": "handout-personal-text.json?v=13079bd4"}], LINKS = [];
+  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《動物亂數》", "img": ["handout-1.webp?v=068e1686", "handout-2.webp?v=33213b04", "handout-3.webp?v=addf40cf", "handout-4.webp?v=0e253fd8", "handout-5.webp?v=6ba1c206"], "pdf": "handout.pdf?v=d4e86349", "name": "詹宗龍-動物亂數-學思達講義(小組).pdf", "wide": true, "tl": "handout-text.json?v=399f0493"}, {"tab": "講義(個人)", "title": "學思達講義(個人)《動物亂數》", "img": ["handout-personal-1.webp?v=2efec37f", "handout-personal-2.webp?v=74b4811c"], "pdf": "handout-personal.pdf?v=1a68615a", "name": "詹宗龍-動物亂數-學思達講義(個人).pdf", "wide": true, "tl": "handout-personal-text.json?v=b33ed556"}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
